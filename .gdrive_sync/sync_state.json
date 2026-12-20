@@ -1,9 +1,9 @@
 {
-  "last_sync_utc": "2026-12-20T03:07:31Z",
-  "source_sha256": "b509712fe385b72033b26010d7024649f6a488208e9153b2944e19e88191ec03",
+  "last_sync_utc": "2026-12-20T05:06:26Z",
+  "source_sha256": "25f20ed1dbd4c1b8130f48f84678ceb0685a390f8d071c5ef4e5e8a43f9146ee",
   "drive_files_sha256": null,
   "handled_trigger_comment_ids": [],
   "last_inline_trigger_sha256": null,
   "last_trigger_file_mtime": null,
-  "last_summary": "首次匯入 Google Doc (1r3GkQ3aQwzqsAwa8Lrcxz3QcKGtZVST_kNNeFQjZ8DE) 並建立獨立同步倉庫"
+  "last_summary": "多演員分權夜同步：兒子修訂 L57/L62c/L68，已廣播至5位演員分檔與Master Doc，重生成語音(-60dB+80ms)/2D影片/HTML/Word/A5 PDF"
 }

@@ -5,3 +5,6 @@
 .gdrive_sync/doc_full.json
 .gdrive_sync/drive_files.json
 .gdrive_sync/prev_manifest.json
+.gdrive_sync/comments.json
+.gdrive_sync/role_docs_out/
+.gdrive_sync/role_docs_pulled/

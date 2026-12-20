@@ -50,5 +50,65 @@
     "prefer_standard_mandarin": true,
     "trim_threshold_db": -60,
     "tail_pad_sec": 0.08
+  },
+  "role_docs": {
+    "dad": {
+      "name": "父親",
+      "doc_id": "14A-HxOQ15nqbbEUeLLggzuKgvR6KEw3fVKvGcJPigIA",
+      "doc_url": "https://docs.google.com/document/d/14A-HxOQ15nqbbEUeLLggzuKgvR6KEw3fVKvGcJPigIA/edit"
+    },
+    "mom": {
+      "name": "母親",
+      "doc_id": "1wd3xDEijrMYWkV9RQ26wj8sbjGvJ1V_cQhGgS-afYFM",
+      "doc_url": "https://docs.google.com/document/d/1wd3xDEijrMYWkV9RQ26wj8sbjGvJ1V_cQhGgS-afYFM/edit"
+    },
+    "son": {
+      "name": "兒子",
+      "doc_id": "1uZAv-yWP3YxMXP7Wabq8-UfPEcgvSFB4PiUId8950I0",
+      "doc_url": "https://docs.google.com/document/d/1uZAv-yWP3YxMXP7Wabq8-UfPEcgvSFB4PiUId8950I0/edit"
+    },
+    "daughter": {
+      "name": "女兒",
+      "doc_id": "14lfL6P6fqJ-9Tx-3VNNQkebZAy30vMtYEf1YzmmyL9Q",
+      "doc_url": "https://docs.google.com/document/d/14lfL6P6fqJ-9Tx-3VNNQkebZAy30vMtYEf1YzmmyL9Q/edit"
+    },
+    "grandpa": {
+      "name": "爺爺",
+      "doc_id": "1Nl22zmdDIjuUaTUPBPqZqOxw5weqh4-VS_hN-GQODUU",
+      "doc_url": "https://docs.google.com/document/d/1Nl22zmdDIjuUaTUPBPqZqOxw5weqh4-VS_hN-GQODUU/edit"
+    },
+    "grandma": {
+      "name": "奶奶",
+      "doc_id": "1Bgp9P1rM7clkqk5Jdytgj2grJHnoc8YLf38UqbX7kmE",
+      "doc_url": "https://docs.google.com/document/d/1Bgp9P1rM7clkqk5Jdytgj2grJHnoc8YLf38UqbX7kmE/edit"
+    }
+  },
+  "role_docs_policy": {
+    "strict_ownership_whitelist": true,
+    "auto_revert_unauthorized_edits": true,
+    "broadcast_on_change": true,
+    "poll_minutes": 15
+  },
+  "ministry_docs": {
+    "scripture": {
+      "name": "經文與舞台主旨修訂本（經文組專屬）",
+      "doc_id": "1aGBe0zzflXXRfz1-QxzGf4aKGd7Q0p0NNY_6IMbw2wM",
+      "doc_url": "https://docs.google.com/document/d/1aGBe0zzflXXRfz1-QxzGf4aKGd7Q0p0NNY_6IMbw2wM/edit"
+    },
+    "visuals": {
+      "name": "舞台背景與視覺設計（視覺美工組專屬）",
+      "doc_id": "1hL1Kg1UwPMO0hTP1jN477m-_hsn0u25VMWIRq5O1u2w",
+      "doc_url": "https://docs.google.com/document/d/1hL1Kg1UwPMO0hTP1jN477m-_hsn0u25VMWIRq5O1u2w/edit"
+    },
+    "audio": {
+      "name": "音樂・歌曲・語音設定表（音控配音組專屬）",
+      "doc_id": "192uV9je5NdRfHsqGM1yWk3KnPVxByfVF6O1VV7ouQkw",
+      "doc_url": "https://docs.google.com/document/d/192uV9je5NdRfHsqGM1yWk3KnPVxByfVF6O1VV7ouQkw/edit"
+    }
+  },
+  "media_folders": {
+    "backdrops_folder_id": null,
+    "music_folder_id": null,
+    "actor_voice_folders": {}
   }
 }
