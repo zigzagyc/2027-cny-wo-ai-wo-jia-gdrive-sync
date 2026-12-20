@@ -1,0 +1,54 @@
+{
+  "project_name": "我AI我家（Google Docs 同步版）",
+  "doc_id": "1r3GkQ3aQwzqsAwa8Lrcxz3QcKGtZVST_kNNeFQjZ8DE",
+  "doc_tab": null,
+  "drive_input_folder_id": null,
+  "drive_output_folder_id": null,
+  "input_mode": "auto",
+  "outline_policy": "draft_only",
+  "publish_targets": {
+    "github_pages": true,
+    "gdrive_output": false
+  },
+  "on_demand_trigger": {
+    "enabled": true,
+    "poll_minutes": 15,
+    "comment_keywords": [
+      "#更新",
+      "#發布",
+      "#发布",
+      "#PUBLISH",
+      "#UPDATE",
+      "#SYNC",
+      "/publish",
+      "/update"
+    ],
+    "inline_tags": [
+      "[請求更新]",
+      "[请求更新]",
+      "[立即更新]",
+      "[PUBLISH]",
+      "[UPDATE_NOW]"
+    ],
+    "wip_guard_tags": [
+      "[草稿未完成]",
+      "[草稿]",
+      "[WIP]",
+      "[DO NOT PUBLISH]"
+    ],
+    "reply_to_trigger_comment": true
+  },
+  "stage_constraints": {
+    "mics": 5,
+    "same_side_reentry": true,
+    "fixed_props": [
+      "1 把中央主椅子＋1 張小桌"
+    ],
+    "language": "zh-Hant"
+  },
+  "voice_preferences": {
+    "prefer_standard_mandarin": true,
+    "trim_threshold_db": -60,
+    "tail_pad_sec": 0.08
+  }
+}

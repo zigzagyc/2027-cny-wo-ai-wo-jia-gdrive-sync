@@ -1,0 +1,7 @@
+~$*
+.stage_build_tmp/
+.DS_Store
+.gdrive_sync/source.md
+.gdrive_sync/doc_full.json
+.gdrive_sync/drive_files.json
+.gdrive_sync/prev_manifest.json

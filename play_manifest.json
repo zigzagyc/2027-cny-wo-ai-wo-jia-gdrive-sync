@@ -1,0 +1,2413 @@
+{
+  "title": "我「AI」我家",
+  "subtitle": "在 AI 時代，用真理分辨、用愛陪伴、榮神益人",
+  "event_badge": "2027 春節團契聯歡短劇",
+  "language": "zh-Hant",
+  "theme": {
+    "primary": "#8f1d24",
+    "accent": "#f0c76e",
+    "bg_deep": "#141014"
+  },
+  "downloads": [
+    {
+      "icon": "🎥",
+      "title": "2D 動畫走位與話筒流轉視頻",
+      "sub": "含 5 支無線話筒遞麥標示（1280×720 MP4）",
+      "href": "video/我AI我家_動畫排練預覽.mp4"
+    },
+    {
+      "icon": "📱",
+      "title": "手機大字版劇本 PDF",
+      "sub": "A5 豎版免縮放・含 5 話筒路線表",
+      "href": "我AI我家_劇本初稿_手機大字版.pdf"
+    },
+    {
+      "icon": "🎛",
+      "title": "音控與話筒操作指南 PDF",
+      "sub": "卡片式手機大字・現場控台速查",
+      "href": "音控與投影操作指南_手機大字版.pdf"
+    },
+    {
+      "icon": "📋",
+      "title": "角色報名與排練簽到表 PDF",
+      "sub": "含 6 角色＋幕後聲優＋話筒分工",
+      "href": "我AI我家_角色報名與排練簽到表_手機大字版.pdf"
+    },
+    {
+      "icon": "📝",
+      "title": "完整劇本 Word 原稿",
+      "sub": "方便團契同工修訂與批註",
+      "href": "我AI我家_劇本初稿.docx",
+      "download": true
+    },
+    {
+      "icon": "📽",
+      "title": "16:9 舞台投影簡報 PPTX",
+      "sub": "支援遙控器順播＋演員頭像頁",
+      "href": "我AI我家_舞台投影.pptx",
+      "download": true
+    }
+  ],
+  "roles": [
+    {
+      "id": "dad",
+      "name": "父親",
+      "category": "stage",
+      "tagline": "美國程序員・效率控（②藍麥）",
+      "color": "#2563eb",
+      "avatar": "assets/avatar_dad.png",
+      "voice": {
+        "edge": "zh-CN-YunxiNeural",
+        "rate": "+5%",
+        "pitch": "-2Hz",
+        "say_fallback": "Tingting",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "name": "母親",
+      "category": "stage",
+      "tagline": "持家細心・聖經把關人（①紅麥）",
+      "color": "#dc2626",
+      "avatar": "assets/avatar_mom.png",
+      "voice": {
+        "edge": "zh-CN-XiaoxiaoNeural",
+        "rate": "+4%",
+        "pitch": "+1Hz",
+        "say_fallback": "Tingting",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "name": "兒子",
+      "category": "stage",
+      "tagline": "初中生・把AI當魔鏡（③青麥）",
+      "color": "#059669",
+      "avatar": "assets/avatar_son.png",
+      "voice": {
+        "edge": "zh-CN-XiaoyiNeural",
+        "rate": "+10%",
+        "pitch": "+5Hz",
+        "say_fallback": "Meijia",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "daughter",
+      "name": "女兒",
+      "category": "stage",
+      "tagline": "高中生・人間清醒（⑤粉麥共用）",
+      "color": "#9333ea",
+      "avatar": "assets/avatar_daughter.png",
+      "voice": {
+        "edge": "zh-CN-XiaoxiaoNeural",
+        "rate": "+8%",
+        "pitch": "+7Hz",
+        "say_fallback": "Tingting",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "grandpa",
+      "name": "爺爺",
+      "category": "stage",
+      "tagline": "護妻長輩・堅信老辦法（④金麥）",
+      "color": "#b45309",
+      "avatar": "assets/avatar_grandpa.png",
+      "voice": {
+        "edge": "zh-CN-YunjianNeural",
+        "rate": "-10%",
+        "pitch": "-8Hz",
+        "say_fallback": "Tingting",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "grandma",
+      "name": "奶奶",
+      "category": "stage",
+      "tagline": "幽默捧哏・氣氛擔當（⑤粉麥）",
+      "color": "#be185d",
+      "avatar": "assets/avatar_grandma.png",
+      "voice": {
+        "edge": "zh-CN-XiaoxiaoNeural",
+        "rate": "-8%",
+        "pitch": "-7Hz",
+        "say_fallback": "Tingting",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "anchor_a",
+      "name": "主播甲（養生）",
+      "category": "vo",
+      "icon": "📱",
+      "color": "#475569",
+      "voice": {
+        "edge": "zh-CN-XiaoyiNeural",
+        "rate": "+22%",
+        "pitch": "+4Hz",
+        "say_fallback": "Meijia",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "anchor_b",
+      "name": "主播乙（食安）",
+      "category": "vo",
+      "icon": "📢",
+      "color": "#334155",
+      "voice": {
+        "edge": "zh-CN-YunjianNeural",
+        "rate": "+20%",
+        "pitch": "+2Hz",
+        "say_fallback": "Tingting",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI 語音助手",
+      "category": "vo",
+      "icon": "🤖",
+      "color": "#0e7490",
+      "voice": {
+        "edge": "zh-TW-HsiaoChenNeural",
+        "rate": "+8%",
+        "pitch": "+5Hz",
+        "say_fallback": "Meijia",
+        "fx": "ai"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "colleague",
+      "name": "同事老王",
+      "category": "vo",
+      "icon": "📞",
+      "color": "#c2410c",
+      "voice": {
+        "edge": "zh-CN-YunxiNeural",
+        "rate": "+18%",
+        "pitch": "+2Hz",
+        "say_fallback": "Tingting",
+        "fx": "telephone"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "brother_a",
+      "name": "微信 A 弟兄",
+      "category": "vo",
+      "icon": "💬",
+      "color": "#2563eb",
+      "voice": {
+        "edge": "zh-CN-YunjianNeural",
+        "rate": "+8%",
+        "pitch": "+0Hz",
+        "say_fallback": "Tingting",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "sister_b",
+      "name": "微信 B 姊妹",
+      "category": "vo",
+      "icon": "💬",
+      "color": "#db2777",
+      "voice": {
+        "edge": "zh-CN-XiaoxiaoNeural",
+        "rate": "+6%",
+        "pitch": "+2Hz",
+        "say_fallback": "Meijia",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    },
+    {
+      "id": "brother_c",
+      "name": "微信 C 弟兄",
+      "category": "vo",
+      "icon": "💬",
+      "color": "#0d9488",
+      "voice": {
+        "edge": "zh-CN-YunyangNeural",
+        "rate": "+10%",
+        "pitch": "+0Hz",
+        "say_fallback": "Tingting",
+        "fx": "none"
+      },
+      "voice_sets": [
+        {
+          "id": "ai",
+          "label": "🤖 AI 默認語音"
+        }
+      ]
+    }
+  ],
+  "scenes": {
+    "cover": {
+      "layout": "cover",
+      "bg": "assets/bg_cover.jpg",
+      "badge": "2027 春節團契聯歡短劇",
+      "title": "我「AI」我家",
+      "subtitle": "在 AI 時代，用真理分辨、用愛陪伴、榮神益人"
+    },
+    "cast": {
+      "layout": "cast",
+      "bg": "assets/bg_cover.jpg",
+      "act_pill": "演 員 陣 容",
+      "title": "《我「AI」我家》登場人物介紹",
+      "time_pill": "新春獻演",
+      "pill_color": "#a82020"
+    },
+    "act1": {
+      "layout": "backdrop",
+      "bg": "assets/bg_act1_desk.jpg",
+      "act_pill": "第 一 幕",
+      "title": "手機裡的「魔鏡」",
+      "time_pill": "除夕 5:00 PM",
+      "pill_color": "#b02424",
+      "footer_bar": "場景：放學回家・客廳與書桌（5支無線話筒：①紅母 ③青兒 ⑤粉奶）"
+    },
+    "act2": {
+      "layout": "backdrop",
+      "bg": "assets/bg_act2_kitchen.jpg",
+      "act_pill": "第 二 幕",
+      "title": "養生茶與「白開水年夜飯」",
+      "time_pill": "除夕 5:30 PM",
+      "pill_color": "#a8481c",
+      "footer_bar": "場景：剛從診所回來・客廳與廚房餐桌（②藍父 ④金爺登場）"
+    },
+    "scr_tim": {
+      "layout": "card",
+      "bg": "assets/bg_scripture.jpg",
+      "badge": "聖經真理・感恩領受",
+      "cards": [
+        {
+          "body": "「凡神所造的物都是好的，若感謝著領受，就沒有一樣可棄的，都因神的道和人的祈求成為聖潔了。」",
+          "ref": "—— 提摩太前書 4:4–5（和合本）"
+        }
+      ],
+      "takeaway": "AI 能幫查資料，但負責任的核實不能省；帶著感恩的心領受神所賜的，免於焦慮。"
+    },
+    "act3_alarm": {
+      "layout": "alert",
+      "act_pill": "第 三 幕",
+      "title": "除夕夜「推遲的發布」",
+      "time_pill": "除夕 5:45 PM",
+      "banner": "工作群刷屏：發布被迫推遲！",
+      "lines": [
+        {
+          "color": "#ffe6c3",
+          "text": "臨時變動：發布前 AI 突然大改 47 個文件"
+        },
+        {
+          "color": "#ffc073",
+          "text": "測試受阻：QA 無法按原計劃完成測試"
+        },
+        {
+          "color": "#f5a591",
+          "text": "群裡現狀：本月第 3 次推翻重來・爭論不斷"
+        }
+      ],
+      "counter_label": "除夕未讀工作消息：",
+      "counter_start": 42,
+      "counter_step": 3,
+      "status_line": "發布狀態：DELAYED（等待重新核對與回歸測試）",
+      "call_bar": "📞 來電中：同事 老王（除夕加班）"
+    },
+    "scr_col": {
+      "layout": "card",
+      "bg": "assets/bg_scripture.jpg",
+      "act_pill": "第 三 幕",
+      "title": "父親的手機鎖屏壁紙",
+      "time_pill": "工作為榮耀神",
+      "pill_color": "#2a5c8a",
+      "badge": "農曆除夕・主恩夠用",
+      "cards": [
+        {
+          "body": "「無論做甚麼，都要從心裡做，像是給主做的，不是給人做的，因你們知道從主那裡必得著基業為賞賜；你們所事奉的乃是主基督。」",
+          "ref": "—— 歌羅西書 3:23–24（和合本）"
+        }
+      ],
+      "takeaway": "AI 不是我們的主人，效率與 KPI 也不是——我們工作，歸根結底是為了榮耀神！"
+    },
+    "act4": {
+      "layout": "backdrop",
+      "bg": "assets/bg_act4_livingroom.jpg",
+      "act_pill": "第 四 幕",
+      "title": "作業、獨居關懷 與講道稿",
+      "time_pill": "除夕 6:00 PM",
+      "pill_color": "#9c342a",
+      "footer_bar": "獨立思考與基本功不可少 ｜ 帶著愛心與檢驗，AI 能服事人、祝福人（獨居關懷）"
+    },
+    "sermon": {
+      "layout": "card",
+      "bg": "assets/bg_act4_livingroom.jpg",
+      "act_pill": "第 四 幕",
+      "title": "父親的「AI 潤色講道稿」",
+      "time_pill": "講道預演",
+      "pill_color": "#b42626",
+      "badge": "主日團契信息：《忙碌中的自律》（AI 深度潤色增強版）",
+      "cards": [
+        {
+          "style": "error",
+          "ref": "❌ AI 幻覺：《以弗所書》一共只有 6 章！",
+          "body": "……正如聖經《以弗所書》7章3節所說：「凡晝夜拼搏的，必靠自我努力得以稱義。」……"
+        },
+        {
+          "style": "error",
+          "ref": "❌ 違背聖經真理：應是「因信稱義」",
+          "body": "……因此，人只要憑著堅強的意志和自身努力，就能在神面前贏得救恩與稱義……"
+        }
+      ]
+    },
+    "scr_thess": {
+      "layout": "card",
+      "bg": "assets/bg_scripture.jpg",
+      "badge": "回歸聖經・凡事察驗",
+      "cards": [
+        {
+          "body": "「但要凡事察驗，善美的要持守。」",
+          "ref": "—— 帖撒羅尼迦前書 5:21"
+        },
+        {
+          "body": "「你們得救是本乎恩，也因著信；這並不是出於自己，乃是神所賜的；也不是出於行為，免得有人自誇。」",
+          "ref": "—— 以弗所書 2:8–9"
+        }
+      ],
+      "takeaway": "AI 沒有敬畏神的心；信仰與真理，永遠不能外包給機器！"
+    },
+    "act5_dinner": {
+      "layout": "backdrop",
+      "bg": "assets/bg_act5_dinner.jpg",
+      "act_pill": "第 五 幕",
+      "title": "除夕團圓飯・真實的陪伴",
+      "time_pill": "除夕 7:00 PM",
+      "pill_color": "#b02424",
+      "footer_bar": "機器再聰明都是冷的；多看看身邊人的眼睛，少盯一點冰冷的屏幕。（⑤粉麥：奶奶 → 女兒）"
+    },
+    "act5_wechat": {
+      "layout": "chat",
+      "act_pill": "第 五 幕",
+      "title": "飯後・教會微信群",
+      "time_pill": "除夕 8:15 PM",
+      "pill_color": "#2a7d56",
+      "chat_title": "喜樂團契大家庭 (48)",
+      "messages": [
+        {
+          "id": "brother_a",
+          "avatar": "A",
+          "color": "#4285f4",
+          "name": "A 弟兄",
+          "text": "大家新年好！我最近天天讓 AI 寫早晚禱告詞，又押韻又感人，超省心！"
+        },
+        {
+          "id": "sister_b",
+          "avatar": "B",
+          "color": "#ea6c80",
+          "name": "B 姊妹",
+          "text": "我也剛用 AI 寫了篇感恩見證，比我自己寫的還深刻！"
+        },
+        {
+          "id": "brother_c",
+          "avatar": "C",
+          "color": "#2ea896",
+          "name": "C 弟兄",
+          "text": "我連傳福音回覆慕道友，都直接讓 AI 生成，一秒回覆！"
+        }
+      ]
+    },
+    "act5_mom_reply": {
+      "layout": "typing_anim",
+      "act_pill": "第 五 幕",
+      "title": "飯後・教會微信群",
+      "time_pill": "除夕 8:18 PM",
+      "pill_color": "#2a7d56",
+      "chat_title": "喜樂團契大家庭 (48)",
+      "messages": [
+        {
+          "id": "brother_a",
+          "avatar": "A",
+          "color": "#4285f4",
+          "name": "A 弟兄",
+          "text": "大家新年好！我最近天天讓 AI 寫早晚禱告詞，又押韻又感人，超省心！"
+        },
+        {
+          "id": "sister_b",
+          "avatar": "B",
+          "color": "#ea6c80",
+          "name": "B 姊妹",
+          "text": "我也剛用 AI 寫了篇感恩見證，比我自己寫的還深刻！"
+        },
+        {
+          "id": "brother_c",
+          "avatar": "C",
+          "color": "#2ea896",
+          "name": "C 弟兄",
+          "text": "我連傳福音回覆慕道友，都直接讓 AI 生成，一秒回覆！"
+        }
+      ],
+      "draft": "弟兄姊妹，這樣不對！禱告是跟神真實的交通，怎麼能讓機器代勞？連感恩和傳福音都交給 AI，神要的是真實的心，不是華麗詞藻……",
+      "final_msg": "AI 時代，我們得到了很多便利，但感恩、禱告與祈求，還是要倚靠神，親力親為。願我們把萬事交託給主，祝大家新春蒙恩！",
+      "sender_avatar": "媽",
+      "highlight_scene": "act5_mom_gold"
+    },
+    "act5_mom_gold": {
+      "layout": "card",
+      "bg": "assets/bg_scripture.jpg",
+      "badge": "母親在教會群回覆",
+      "cards": [
+        {
+          "body": "「AI 時代，我們得到了很多便利，但感恩、禱告與祈求，還是要倚靠神，親力親為。願我們把萬事交託給主，祝大家新春蒙恩！」",
+          "ref": "—— 感恩、禱告與祈求，親力親為，萬事交託給主"
+        }
+      ]
+    },
+    "finale": {
+      "layout": "finale",
+      "bg": "assets/bg_cover.jpg",
+      "badge": "2027 新春蒙恩・劇終謝幕",
+      "title": "AI 再聰明，有「愛」才成家！",
+      "box_lines": [
+        "祝各位弟兄姊妹新春快樂！",
+        "倚靠神，平安喜樂",
+        "在 AI 時代做更好的自己 —— 榮神益人！"
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "id": "S01",
+      "act": "cover",
+      "act_label": "開場片頭",
+      "kind": "slide",
+      "scene": "cover",
+      "role": "sfx",
+      "dir": "開演前片頭頁面",
+      "text": "《我「AI」我家》2027 春節團契聯歡短劇"
+    },
+    {
+      "id": "S02",
+      "act": "cast",
+      "act_label": "登場人物介紹",
+      "kind": "slide",
+      "scene": "cast",
+      "role": "sfx",
+      "dir": "主持人介紹 6 位登場演員",
+      "text": "《我「AI」我家》登場人物介紹"
+    },
+    {
+      "id": "S03",
+      "act": "act1",
+      "act_label": "第一幕：手機裡的「魔鏡」",
+      "kind": "slide",
+      "scene": "act1",
+      "role": "sfx",
+      "dir": "母親與背書包的兒子從右側進門，奶奶從左側出來整理碗筷",
+      "text": "第一幕：手機裡的「魔鏡」（除夕 5:00 PM）"
+    },
+    {
+      "id": "L01",
+      "act": "act1",
+      "kind": "line",
+      "scene": "act1",
+      "role": "mom",
+      "audio": "audio/lines/L01.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L01.mp3"
+      },
+      "dir": "急匆匆放菜（①紅麥）",
+      "text": "快洗手寫作業！今晚過年，明兒還得上學。我去煮飯，等你爸帶爺爺從診所回來就開席。"
+    },
+    {
+      "id": "L02",
+      "act": "act1",
+      "kind": "line",
+      "scene": "act1",
+      "role": "grandma",
+      "audio": "audio/lines/L02.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L02.mp3"
+      },
+      "dir": "搖頭偷笑（⑤粉麥）",
+      "text": "哎喲，喝杯養生茶都能喝進診所，這茶後勁兒夠衝的！"
+    },
+    {
+      "id": "L03",
+      "act": "act1",
+      "kind": "line",
+      "scene": "act1",
+      "role": "mom",
+      "audio": "audio/lines/L03.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L03.mp3"
+      },
+      "dir": "嘆氣，退到左側掏出手機滑短視頻",
+      "text": "媽，別揭短了，怪我耳根子軟……我先洗菜去。"
+    },
+    {
+      "id": "V01a",
+      "act": "act1",
+      "kind": "vo",
+      "scene": "act1",
+      "role": "anchor_a",
+      "audio": "audio/01a_act1_anchor_a.mp3",
+      "audio_sets": {
+        "ai": "audio/01a_act1_anchor_a.mp3"
+      },
+      "dir": "手機短視頻外放（誇張喊麥）",
+      "text": "家人們！超市這兩種菜千萬別買！甲醛泡白菜、硫磺熏春筍，全是科技與狠活！"
+    },
+    {
+      "id": "V01b",
+      "act": "act1",
+      "kind": "vo",
+      "scene": "act1",
+      "chainWithPrev": true,
+      "sfxBefore": "audio/sfx_swipe.mp3",
+      "role": "anchor_b",
+      "audio": "audio/01b_act1_anchor_b.mp3",
+      "audio_sets": {
+        "ai": "audio/01b_act1_anchor_b.mp3"
+      },
+      "dir": "滑屏切換下一條短視頻",
+      "text": "緊急提醒！注水牛肉、合成鴨血，還有抗生素雞、重金屬大魚——過年買菜千萬別中招！"
+    },
+    {
+      "id": "L04",
+      "act": "act1",
+      "kind": "line",
+      "scene": "act1",
+      "role": "mom",
+      "audio": "audio/lines/L04.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L04.mp3"
+      },
+      "dir": "臉越聽越苦，跟奶奶往左側退去廚房",
+      "text": "這不能吃，那不能吃……這飯還讓不讓人做了？"
+    },
+    {
+      "id": "L05",
+      "act": "act1",
+      "kind": "line",
+      "scene": "act1",
+      "role": "son",
+      "audio": "audio/lines/L05.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L05.mp3"
+      },
+      "dir": "確認媽媽走了，拿手機當魔鏡耍寶（③青麥）",
+      "text": "AI, AI, on the phone, who is the cleverest in the town? 魔鏡魔鏡，咱這一片兒誰最聰明？"
+    },
+    {
+      "id": "V02",
+      "act": "act1",
+      "kind": "vo",
+      "scene": "act1",
+      "role": "ai",
+      "audio": "audio/02_act1_ai_1.mp3",
+      "audio_sets": {
+        "ai": "audio/02_act1_ai_1.mp3"
+      },
+      "dir": "AI 語音助手（超甜拍馬屁）",
+      "text": "那還用問？當然是您呀！您這腦瓜子，放全宇宙都屬於超綱水平！"
+    },
+    {
+      "id": "L06",
+      "act": "act1",
+      "kind": "line",
+      "scene": "act1",
+      "role": "son",
+      "audio": "audio/lines/L06.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L06.mp3"
+      },
+      "dir": "樂開花，對著手機下指令",
+      "text": "行啊這哥們兒，嘴真甜！幫我寫篇歷史短文《獨立宣言》，重點誇誇華盛頓怎麼簽字的！寫得像普通初中生啊，別顯擺大詞，免得老師查出來！"
+    },
+    {
+      "id": "V03",
+      "act": "act1",
+      "kind": "vo",
+      "scene": "act1",
+      "role": "ai",
+      "audio": "audio/03_act1_ai_2.mp3",
+      "audio_sets": {
+        "ai": "audio/03_act1_ai_2.mp3"
+      },
+      "dir": "AI 語音助手",
+      "text": "沒問題！您這視角簡直降維打擊！馬上安排！"
+    },
+    {
+      "id": "L07",
+      "act": "act1",
+      "kind": "line",
+      "scene": "act1",
+      "role": "son",
+      "audio": "audio/lines/L07.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L07.mp3"
+      },
+      "dir": "順嘴加一句",
+      "text": "對了，順便替我想個詞兒，解釋我房間為啥這麼亂！"
+    },
+    {
+      "id": "V04",
+      "act": "act1",
+      "kind": "vo",
+      "scene": "act1",
+      "role": "ai",
+      "audio": "audio/04_act1_ai_3.mp3",
+      "audio_sets": {
+        "ai": "audio/04_act1_ai_3.mp3"
+      },
+      "dir": "AI 語音助手",
+      "text": "您就跟令堂匯報——這不叫亂，這叫『沉浸式創意發散空間』！"
+    },
+    {
+      "id": "L08",
+      "act": "act1",
+      "kind": "line",
+      "scene": "act1",
+      "role": "son",
+      "audio": "audio/lines/L08.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L08.mp3"
+      },
+      "dir": "豎起大拇指，得意抄作業",
+      "text": "絕了！這叫動口不動手，純靠腦子吃飯！"
+    },
+    {
+      "id": "S04",
+      "act": "act2",
+      "act_label": "第二幕：養生茶與「白開水年夜飯」",
+      "kind": "slide",
+      "scene": "act2",
+      "role": "sfx",
+      "dir": "父親（②藍麥）扶爺爺（④金麥）從右側進門，奶奶（⑤粉麥）從左側迎上",
+      "text": "第二幕：養生茶與「白開水年夜飯」（除夕 5:30 PM）"
+    },
+    {
+      "id": "L09",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "grandpa",
+      "audio": "audio/lines/L09.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L09.mp3"
+      },
+      "dir": "拉住父親，傅明老人式壓低聲音",
+      "text": "記住了，這事兒咱內部消化，堅決不許搞擴大化！大過年的，她出發點還是好的嘛！"
+    },
+    {
+      "id": "L10",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "dad",
+      "audio": "audio/lines/L10.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L10.mp3"
+      },
+      "dir": "忍笑拍拍爺爺背",
+      "text": "爸，您把心放肚子裡，我哪敢批鬥她呀！醫生也說沒大事，就頭暈，她就是太輕信 AI。"
+    },
+    {
+      "id": "L11",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "grandma",
+      "audio": "audio/lines/L11.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L11.mp3"
+      },
+      "dir": "遞上一杯溫水，笑著",
+      "text": "老頭子，快喝杯水喘口氣！"
+    },
+    {
+      "id": "L12",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "grandpa",
+      "audio": "audio/lines/L12.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L12.mp3"
+      },
+      "dir": "笑呵呵",
+      "text": "沒大事兒，就頭暈兩分鐘，正好去診所量了回血壓！"
+    },
+    {
+      "id": "L13",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "mom",
+      "audio": "audio/lines/L13.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L13.mp3"
+      },
+      "dir": "從左側廚房連忙出來，滿臉愧疚遞毛巾",
+      "text": "爸，對不住！我問 AI 降壓喝啥茶，它誇得跟神仙水似的，哪知道跟您降壓藥打架啊！"
+    },
+    {
+      "id": "L14",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "grandpa",
+      "audio": "audio/lines/L14.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L14.mp3"
+      },
+      "dir": "擺手大方",
+      "text": "沒事兒沒事兒，咱不往心裡去！"
+    },
+    {
+      "id": "L15",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "mom",
+      "audio": "audio/lines/L15.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L15.mp3"
+      },
+      "dir": "認真看向大家，點出第一個要點",
+      "text": "我算長記性了——AI 能查資料，但它不替咱的命負責！該核實的一步不能省！"
+    },
+    {
+      "id": "L16",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "dad",
+      "audio": "audio/lines/L16.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L16.mp3"
+      },
+      "dir": "揉肚子",
+      "text": "覺悟挺高！老婆，餓前胸貼後背了，晚飯幾點開席呀？"
+    },
+    {
+      "id": "L17a",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "mom",
+      "audio": "audio/lines/L17a.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L17a.mp3"
+      },
+      "dir": "瞬間崩潰",
+      "text": "開什麼席呀！剛刷了圈 AI 養生帖——雞說打抗生素，魚說重金屬超標！"
+    },
+    {
+      "id": "L17b",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "grandma",
+      "audio": "audio/lines/L17b.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L17b.mp3"
+      },
+      "dir": "一臉驚訝補刀",
+      "text": "哎喲！那青菜雞蛋總能吃吧？"
+    },
+    {
+      "id": "L17c",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "mom",
+      "audio": "audio/lines/L17c.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L17c.mp3"
+      },
+      "dir": "左手舉青菜，右手舉雞蛋，無奈笑嘆",
+      "text": "青菜帶農藥，雞蛋膽固醇高！合著全廚房就剩一壺白開水沒被 AI 拉黑！要不今晚一人端碗白開水過年？"
+    },
+    {
+      "id": "L18",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "grandma",
+      "audio": "audio/lines/L18.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L18.mp3"
+      },
+      "dir": "笑呵呵解圍（同時女兒從左側廚房探頭出來，奶奶旁遞⑤粉麥）",
+      "text": "行啊，還不用刷碗了！"
+    },
+    {
+      "id": "L18b",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "daughter",
+      "audio": "audio/lines/L18b.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L18b.mp3"
+      },
+      "dir": "從左側廚房探頭出來，挽住媽媽手臂（⑤粉麥，說完順手遞回身旁奶奶）",
+      "text": "媽，咱可捨不得——你做的菜最香！"
+    },
+    {
+      "id": "L19",
+      "act": "act2",
+      "kind": "line",
+      "scene": "act2",
+      "role": "dad",
+      "audio": "audio/lines/L19.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L19.mp3"
+      },
+      "dir": "笑著拿過她手機放下，輕拍肩膀",
+      "text": "行了，網上專門販賣焦慮，越看越沒法活。別失了平安，聖經怎麼說的？"
+    },
+    {
+      "id": "S05",
+      "act": "act2",
+      "kind": "slide",
+      "scene": "scr_tim",
+      "role": "sfx",
+      "dir": "大屏幕展示經文：提摩太前書 4:4–5",
+      "text": "「凡神所造的物都是好的，若感謝著領受，就沒有一樣可棄的，都因神的道和人的祈求成為聖潔了。」——提摩太前書 4:4–5"
+    },
+    {
+      "id": "L20",
+      "act": "act2",
+      "kind": "line",
+      "scene": "scr_tim",
+      "role": "dad",
+      "audio": "audio/lines/L20.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L20.mp3"
+      },
+      "dir": "溫柔地",
+      "text": "神造的食物都是好的。只要正規安全，咱們存著感恩的心領受，高高興興開飯！"
+    },
+    {
+      "id": "L21",
+      "act": "act2",
+      "kind": "line",
+      "scene": "scr_tim",
+      "role": "mom",
+      "audio": "audio/lines/L21.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L21.mp3"
+      },
+      "dir": "鬆口氣笑了，轉身準備下鍋",
+      "text": "對！差點又掉焦慮坑裡。我這就開火下鍋！"
+    },
+    {
+      "id": "S06",
+      "act": "act3",
+      "act_label": "第三幕：除夕夜「推遲的發布」",
+      "kind": "alert",
+      "scene": "act3_alarm",
+      "role": "sfx",
+      "audio": "audio/05_act3_alarm_ring.mp3",
+      "dir": "手機工作群消息「叮咚」連響，同事來電",
+      "text": "第三幕：除夕夜「推遲的發布」（發布前 AI 突然大改 → 測試被打亂）"
+    },
+    {
+      "id": "L22",
+      "act": "act3",
+      "kind": "line",
+      "scene": "act3_alarm",
+      "role": "dad",
+      "audio": "audio/lines/L22.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L22.mp3"
+      },
+      "dir": "嘆氣，按免提接電話",
+      "text": "喂？老王，大除夕還沒發布完？"
+    },
+    {
+      "id": "V06",
+      "act": "act3",
+      "kind": "vo",
+      "scene": "act3_alarm",
+      "role": "colleague",
+      "audio": "audio/06_act3_colleague_1.mp3",
+      "audio_sets": {
+        "ai": "audio/06_act3_colleague_1.mp3"
+      },
+      "dir": "同事老王電話免提（疲憊無奈）",
+      "text": "哥，發布前有人讓 AI 突襲大改了一版，測試團隊原地傻眼，沒法按計劃測，發布推遲了！能幫我退回原版不？"
+    },
+    {
+      "id": "L23",
+      "act": "act3",
+      "kind": "line",
+      "scene": "act3_alarm",
+      "role": "dad",
+      "audio": "audio/lines/L23.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L23.mp3"
+      },
+      "dir": "揉揉眉心，打開電腦邊排查邊敲鍵盤（停頓約 2.5 秒努力回退衝突），長呼一口氣合上電腦",
+      "text": "得，這月第三回推倒重來了……我看看改了哪兒……（敲鍵盤排查中）……呼，總算退回原版了。大過年的，先饒了自己吃口熱飯吧。"
+    },
+    {
+      "id": "V07",
+      "act": "act3",
+      "kind": "vo",
+      "scene": "act3_alarm",
+      "role": "colleague",
+      "audio": "audio/07_act3_colleague_2.mp3",
+      "audio_sets": {
+        "ai": "audio/07_act3_colleague_2.mp3"
+      },
+      "dir": "同事老王長嘆",
+      "text": "謝謝哥！AI 揮手一分鐘，咱折騰一整宿！"
+    },
+    {
+      "id": "L24",
+      "act": "act3",
+      "kind": "line",
+      "scene": "act3_alarm",
+      "role": "mom",
+      "audio": "audio/lines/L24.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L24.mp3"
+      },
+      "dir": "遞上一杯水，心疼",
+      "text": "怎麼又加班？前陣子不還吹用了 AI 能提前退休嗎？"
+    },
+    {
+      "id": "L25",
+      "act": "act3",
+      "kind": "line",
+      "scene": "act3_alarm",
+      "role": "grandma",
+      "audio": "audio/lines/L25.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L25.mp3"
+      },
+      "dir": "冷面補刀",
+      "text": "就是，這機器跑得比兔子都快，怎麼反倒把人累成驢了？"
+    },
+    {
+      "id": "L26",
+      "act": "act3",
+      "kind": "line",
+      "scene": "act3_alarm",
+      "role": "dad",
+      "audio": "audio/lines/L26.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L26.mp3"
+      },
+      "dir": "苦笑",
+      "text": "現在天天用 AI 推翻重來，以前的討論合作，全成了爭吵。"
+    },
+    {
+      "id": "L27",
+      "act": "act3",
+      "kind": "line",
+      "scene": "act3_alarm",
+      "role": "mom",
+      "audio": "audio/lines/L27.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L27.mp3"
+      },
+      "dir": "嘆氣",
+      "text": "這誰受得了啊？"
+    },
+    {
+      "id": "L27b",
+      "act": "act3",
+      "kind": "line",
+      "scene": "act3_alarm",
+      "role": "dad",
+      "audio": "audio/lines/L27b.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L27b.mp3"
+      },
+      "dir": "收起玩笑，真心疲憊",
+      "text": "單個人是成超人了，可大家合作同工卻越來越難——真的好累。"
+    },
+    {
+      "id": "L28",
+      "act": "act3",
+      "kind": "line",
+      "scene": "act3_alarm",
+      "role": "mom",
+      "audio": "audio/lines/L28.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L28.mp3"
+      },
+      "dir": "輕輕握住他手，溫柔提醒",
+      "text": "別讓進度表當你主人。忘了你壁紙上那句經文了？"
+    },
+    {
+      "id": "L29",
+      "act": "act3",
+      "kind": "line",
+      "scene": "act3_alarm",
+      "role": "dad",
+      "audio": "audio/lines/L29.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L29.mp3"
+      },
+      "dir": "低頭看一眼手機鎖屏，鬆口氣笑了",
+      "text": "對，是給主做的，不是給人做的——心裡一下踏實多了。"
+    },
+    {
+      "id": "S07",
+      "act": "act3",
+      "kind": "slide",
+      "scene": "scr_col",
+      "role": "sfx",
+      "dir": "大屏幕展示父親手機壁紙：歌羅西書 3:23–24",
+      "text": "「無論做甚麼，都要從心裡做，像是給主做的，不是給人做的……」——歌羅西書 3:23–24"
+    },
+    {
+      "id": "S08",
+      "act": "act4",
+      "act_label": "第四幕：作業、獨居關懷 與講道稿",
+      "kind": "slide",
+      "scene": "act4",
+      "role": "sfx",
+      "dir": "爺爺一拍椅子站起來",
+      "text": "第四幕：作業、獨居關懷 與「以弗所書第七章」（除夕 6:00 PM）"
+    },
+    {
+      "id": "L30",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "grandpa",
+      "audio": "audio/lines/L30.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L30.mp3"
+      },
+      "dir": "一拍椅子，官腔氣呼呼",
+      "text": "都瞧見了？媽不敢開火，爸過年加班！依我看這 AI 就得一刀切——全體下崗，通通卸載！"
+    },
+    {
+      "id": "L31",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "son",
+      "audio": "audio/lines/L31.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L31.mp3"
+      },
+      "dir": "跳起來護短",
+      "text": "爺爺，別一竿子打死嘛！前幾天我數學卡殼，爸媽都開會，AI 一步步給我講，比我干瞪眼快多了！"
+    },
+    {
+      "id": "L32",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "grandpa",
+      "audio": "audio/lines/L32.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L32.mp3"
+      },
+      "dir": "冷哼一聲",
+      "text": "哼！那今晚作業拿來，給你媽檢閱檢閱！"
+    },
+    {
+      "id": "L33",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "son",
+      "audio": "audio/lines/L33.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L33.mp3"
+      },
+      "dir": "得意遞上作業紙",
+      "text": "檢閱就檢閱！妥妥拿 A！"
+    },
+    {
+      "id": "L34",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "mom",
+      "audio": "audio/lines/L34.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L34.mp3"
+      },
+      "dir": "看了一眼，樂噴了",
+      "text": "兒子，你這《獨立宣言》寫「華盛頓第一個大筆一揮簽字」——這不胡說八道嘛，全寫錯了！"
+    },
+    {
+      "id": "L35",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "son",
+      "audio": "audio/lines/L35.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L35.mp3"
+      },
+      "dir": "瞪大眼嘴硬爭辯",
+      "text": "不可能吧！AI 吹得那麼瓷實，跟親眼在費城遞過鋼筆似的！"
+    },
+    {
+      "id": "L36",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "mom",
+      "audio": "audio/lines/L36.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L36.mp3"
+      },
+      "dir": "嚴肅起來",
+      "text": "華盛頓那天在紐約帶兵打仗呢，哪空去費城簽字？是你自己先瞎猜，AI 順著你胡編！說，《獨立宣言》誰起草的？這道數學題會推導嗎？"
+    },
+    {
+      "id": "L37",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "son",
+      "audio": "audio/lines/L37.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L37.mp3"
+      },
+      "dir": "低頭摳手指",
+      "text": "呃……林肯？不對，傑佛遜？數學嘛……我看 AI 寫得挺順眼，就順手抄了……"
+    },
+    {
+      "id": "L38",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "mom",
+      "audio": "audio/lines/L38.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L38.mp3"
+      },
+      "dir": "語重心長",
+      "text": "AI 替你抄了答案，卻把你動腦筋的機會偷走了。基本功沒打牢，根本分不清它是幫你還是坑你！"
+    },
+    {
+      "id": "L39",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "grandpa",
+      "audio": "audio/lines/L39.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L39.mp3"
+      },
+      "dir": "點頭拍板",
+      "text": "說到點子上了！"
+    },
+    {
+      "id": "L40",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "dad",
+      "audio": "audio/lines/L40.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L40.mp3"
+      },
+      "dir": "笑著打圓場",
+      "text": "抄作業肯定不行。不過用對地方真能幫大忙——還記得上月我帶兒子用 vibe coding 做的「獨居關懷」軟件嗎？"
+    },
+    {
+      "id": "L41",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "son",
+      "audio": "audio/lines/L41.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L41.mp3"
+      },
+      "dir": "眼神亮起，語氣真誠",
+      "text": "記得！之前教會有位獨居姊妹在家出意外，好幾天沒人發現，大家特別心疼。爸就帶我做了個報平安軟件，超時沒回應就立刻提醒家人和同工探望。那次我沒瞎抄，自己想功能，讓 AI 寫初版，跟爸一遍遍改到真能用！"
+    },
+    {
+      "id": "L42",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "grandpa",
+      "audio": "audio/lines/L42.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L42.mp3"
+      },
+      "dir": "臉色柔和，笑著點頭",
+      "text": "原來是為照顧獨居的弟兄姊妹呀……這孩子心裡裝著人，比啥都強！"
+    },
+    {
+      "id": "L43",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "dad",
+      "audio": "audio/lines/L43.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L43.mp3"
+      },
+      "dir": "欣慰",
+      "text": "對！出發點是愛心，再用心把關，AI 就能成服事人的好工具！"
+    },
+    {
+      "id": "L44",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "grandma",
+      "audio": "audio/lines/L44.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L44.mp3"
+      },
+      "dir": "拍手",
+      "text": "這話公道！菜刀切了手，不能怪菜刀，得看誰拿！"
+    },
+    {
+      "id": "L45",
+      "act": "act4",
+      "kind": "line",
+      "scene": "act4",
+      "role": "dad",
+      "audio": "audio/lines/L45.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L45.mp3"
+      },
+      "dir": "得意飄起來，點開平板投屏",
+      "text": "說到會用，順便瞻仰下我下週團契的講道稿！這週忙，讓 AI 深度潤了個色，您瞧這文采、這高度！"
+    },
+    {
+      "id": "S09",
+      "act": "act4",
+      "kind": "slide",
+      "scene": "sermon",
+      "role": "sfx",
+      "dir": "大屏幕亮出父親講道稿（紅框標錯！）",
+      "text": "《忙碌中的自律》——以弗所書 7:3 ＆ 靠自我努力稱義"
+    },
+    {
+      "id": "L46",
+      "act": "act4",
+      "kind": "line",
+      "scene": "sermon",
+      "role": "mom",
+      "audio": "audio/lines/L46.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L46.mp3"
+      },
+      "dir": "臉色大變，指著屏幕",
+      "text": "停停停！老公，把你引那句經文大聲朗誦一遍！"
+    },
+    {
+      "id": "L47",
+      "act": "act4",
+      "kind": "line",
+      "scene": "sermon",
+      "role": "dad",
+      "audio": "audio/lines/L47.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L47.mp3"
+      },
+      "dir": "美滋滋",
+      "text": "《以弗所書》7章3節啊！多提氣！"
+    },
+    {
+      "id": "L48",
+      "act": "act4",
+      "kind": "line",
+      "scene": "sermon",
+      "role": "mom",
+      "audio": "audio/lines/L48.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L48.mp3"
+      },
+      "dir": "啪地把紙本聖經拍他懷裡",
+      "text": "您自個兒翻！《以弗所書》攏共就六章！您這第七章，是 AI 幫使徒保羅連夜加的番外篇啊？！"
+    },
+    {
+      "id": "L49",
+      "act": "act4",
+      "kind": "line",
+      "scene": "sermon",
+      "role": "dad",
+      "audio": "audio/lines/L49.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L49.mp3"
+      },
+      "dir": "狂翻聖經冒冷汗",
+      "text": "還、還真就六章……"
+    },
+    {
+      "id": "L50",
+      "act": "act4",
+      "kind": "line",
+      "scene": "sermon",
+      "role": "mom",
+      "audio": "audio/lines/L50.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L50.mp3"
+      },
+      "dir": "指著下一句，哭笑不得",
+      "text": "更離譜的在後頭！還「靠自我努力稱義」？聖經講的是「因信稱義」！您明兒敢上台這麼講，牧師當場就得把您麥克風拉閘！"
+    },
+    {
+      "id": "L51",
+      "act": "act4",
+      "kind": "line",
+      "scene": "sermon",
+      "role": "dad",
+      "audio": "audio/lines/L51.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L51.mp3"
+      },
+      "dir": "雙手作揖秒認慫",
+      "text": "謝夫人救命之恩！差點兒現場翻車……"
+    },
+    {
+      "id": "L52",
+      "act": "act4",
+      "kind": "line",
+      "scene": "sermon",
+      "role": "mom",
+      "audio": "audio/lines/L52.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L52.mp3"
+      },
+      "dir": "面向大家，溫柔而堅定",
+      "text": "AI 沒有敬畏神的心，只會編好聽的順著咱們說。信仰和真理不能外包，必須回歸聖經、凡事察驗！"
+    },
+    {
+      "id": "S10",
+      "act": "act4",
+      "kind": "slide",
+      "scene": "scr_thess",
+      "role": "sfx",
+      "dir": "大屏幕展示經文總結",
+      "text": "帖撒羅尼迦前書 5:21 ＋ 以弗所書 2:8–9"
+    },
+    {
+      "id": "S11",
+      "act": "act5",
+      "act_label": "第五幕：除夕團圓飯與微信群",
+      "kind": "slide",
+      "scene": "act5_dinner",
+      "role": "sfx",
+      "dir": "女兒從左側端著餃子上場放到餐桌，全家圍坐吃年夜飯",
+      "text": "第五幕：除夕團圓飯・真實的陪伴（除夕 7:00 PM）"
+    },
+    {
+      "id": "L53",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "grandma",
+      "audio": "audio/lines/L53.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L53.mp3"
+      },
+      "dir": "笑呵呵招呼；說完把⑤粉麥遞給身旁女兒",
+      "text": "餃子來囉！一家人齊齊整整，謝飯禱告，開動！"
+    },
+    {
+      "id": "L54",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "grandpa",
+      "audio": "audio/lines/L54.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L54.mp3"
+      },
+      "dir": "舉杯笑（同時奶奶在旁遞⑤粉麥給女兒）",
+      "text": "感謝主，讓我們一家人在飯桌上還能互相擠兌、彼此提醒！"
+    },
+    {
+      "id": "L55",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "dad",
+      "audio": "audio/lines/L55.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L55.mp3"
+      },
+      "dir": "給女兒夾菜",
+      "text": "閨女，學校裡用 AI 有啥趣事？"
+    },
+    {
+      "id": "L56",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "daughter",
+      "audio": "audio/lines/L56.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L56.mp3"
+      },
+      "dir": "接過⑤粉麥，笑著分享",
+      "text": "昨天跟同學聊小組作業，上課顧不上，就讓 AI 幫我撐場子。"
+    },
+    {
+      "id": "L56b",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "son",
+      "audio": "audio/lines/L56b.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L56b.mp3"
+      },
+      "dir": "好奇接話",
+      "text": "然後呢？"
+    },
+    {
+      "id": "L56c",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "daughter",
+      "audio": "audio/lines/L56c.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L56c.mp3"
+      },
+      "dir": "忍不住笑翻",
+      "text": "下課一看，對方也讓 AI 上線頂班了！倆 AI 客客氣氣互相慰問，正事一字沒定，聊了個寂寞！"
+    },
+    {
+      "id": "L57",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "son",
+      "audio": "audio/lines/L57.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L57.mp3"
+      },
+      "dir": "笑噴出來",
+      "text": "絕了！人還沒開工，倆手機先處成忘年交了！"
+    },
+    {
+      "id": "L58",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "daughter",
+      "audio": "audio/lines/L58.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L58.mp3"
+      },
+      "dir": "放下筷子，笑容慢慢收起",
+      "text": "笑歸笑，其實有件事挺讓人難過的。"
+    },
+    {
+      "id": "L59",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "daughter",
+      "audio": "audio/lines/L59.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L59.mp3"
+      },
+      "dir": "餐桌安靜，輕聲而沉重",
+      "text": "有個跟我差不大的孩子，心裡壓抑沒人傾訴，天天只跟 AI 聊。AI 順著他的絕望越聊越深，最後差點害他輕生，好在搶救回來了。"
+    },
+    {
+      "id": "L59b",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "mom",
+      "audio": "audio/lines/L59b.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L59b.mp3"
+      },
+      "dir": "心頭一緊，輕嘆",
+      "text": "天哪……這太嚇人了。"
+    },
+    {
+      "id": "L60",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "daughter",
+      "audio": "audio/lines/L60.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L60.mp3"
+      },
+      "dir": "看著家人，眼神溫柔堅定",
+      "text": "AI 能秒回一萬句溫柔的話，可它救不了人，也給不了真實的擁抱。"
+    },
+    {
+      "id": "L61",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "grandpa",
+      "audio": "audio/lines/L61.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L61.mp3"
+      },
+      "dir": "輕嘆，摸摸孫女的頭",
+      "text": "機器再聰明都是冷的，一家人吃熱餃子才暖。"
+    },
+    {
+      "id": "L62",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "mom",
+      "audio": "audio/lines/L62.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L62.mp3"
+      },
+      "dir": "溫柔點頭",
+      "text": "是啊，多看看身邊人，少盯點屏幕。"
+    },
+    {
+      "id": "L62a",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "daughter",
+      "audio": "audio/lines/L62a.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L62a.mp3"
+      },
+      "dir": "端起碗盤笑著往左側廚房退場（奶奶同步跟往左側退場；後台把⑤粉交給奶奶）",
+      "text": "媽，您歇著，我來收盤子！"
+    },
+    {
+      "id": "L62b",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "dad",
+      "audio": "audio/lines/L62b.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L62b.mp3"
+      },
+      "dir": "挽起袖子笑，往右側退場（呼應刷碗梗）",
+      "text": "今晚我來刷碗！走，兒子幫忙！"
+    },
+    {
+      "id": "L62c",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "son",
+      "audio": "audio/lines/L62c.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L62c.mp3"
+      },
+      "dir": "端碟子耍寶跟著爸爸往右側退場",
+      "text": "收到！這回可沒 AI 替我洗！"
+    },
+    {
+      "id": "L62d",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_dinner",
+      "role": "grandpa",
+      "audio": "audio/lines/L62d.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L62d.mp3"
+      },
+      "dir": "笑呵呵往右側退場，留母親獨坐中央主椅子",
+      "text": "我去看看烤年糕好沒好！"
+    },
+    {
+      "id": "S12_0",
+      "act": "act5",
+      "kind": "slide",
+      "scene": "act5_wechat",
+      "chatCount": 0,
+      "role": "sfx",
+      "dir": "母親獨坐拿起手機看教會微信群",
+      "text": "飯後・教會微信群「喜樂團契大家庭」"
+    },
+    {
+      "id": "V08a",
+      "act": "act5",
+      "kind": "chat_msg",
+      "scene": "act5_wechat",
+      "chatCount": 1,
+      "role": "brother_a",
+      "audio": "audio/08a_act5_brother_a.mp3",
+      "audio_sets": {
+        "ai": "audio/08a_act5_brother_a.mp3"
+      },
+      "sfxBefore": "audio/sfx_ding.mp3",
+      "dir": "微信群彈出第 1 條消息",
+      "text": "大家新年好！我最近天天讓 AI 寫早晚禱告詞，又押韻又感人，超省心！"
+    },
+    {
+      "id": "V08b",
+      "act": "act5",
+      "kind": "chat_msg",
+      "scene": "act5_wechat",
+      "chatCount": 2,
+      "autoChainIfAi": true,
+      "role": "sister_b",
+      "audio": "audio/08b_act5_sister_b.mp3",
+      "audio_sets": {
+        "ai": "audio/08b_act5_sister_b.mp3"
+      },
+      "sfxBefore": "audio/sfx_ding.mp3",
+      "dir": "微信群彈出第 2 條消息",
+      "text": "我也剛用 AI 寫了篇感恩見證，比我自己寫的還深刻！"
+    },
+    {
+      "id": "V08c",
+      "act": "act5",
+      "kind": "chat_msg",
+      "scene": "act5_wechat",
+      "chatCount": 3,
+      "autoChainIfAi": true,
+      "role": "brother_c",
+      "audio": "audio/08c_act5_brother_c.mp3",
+      "audio_sets": {
+        "ai": "audio/08c_act5_brother_c.mp3"
+      },
+      "sfxBefore": "audio/sfx_ding.mp3",
+      "dir": "微信群彈出第 3 條消息",
+      "text": "我連傳福音回覆慕道友，都直接讓 AI 生成，一秒回覆！"
+    },
+    {
+      "id": "S13",
+      "act": "act5",
+      "kind": "typing_anim",
+      "scene": "act5_mom_reply",
+      "role": "sfx",
+      "dir": "母親眉頭緊鎖快速打字 → 停頓望向家人 → 慢慢清空刪除 → 微笑輸入並發送",
+      "text": "（母親在輸入框打下反對長文後停頓刪除，改發溫柔堅定的回覆…）"
+    },
+    {
+      "id": "L63",
+      "act": "act5",
+      "kind": "line",
+      "scene": "act5_mom_gold",
+      "role": "mom",
+      "audio": "audio/lines/L63.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L63.mp3"
+      },
+      "dir": "微笑著輕聲念出已發送的回覆（屏幕定格金框大字）",
+      "text": "AI 時代，我們得到了很多便利，但感恩、禱告與祈求，還是要倚靠神，親力親為。願我們把萬事交託給主，祝大家新春蒙恩！"
+    },
+    {
+      "id": "S14",
+      "act": "finale",
+      "act_label": "劇終：新春祝福謝幕",
+      "kind": "bgm",
+      "scene": "finale",
+      "role": "sfx",
+      "audio": "audio/09a_finale_intro.mp3",
+      "dir": "歡快新春音樂響起！母親從主椅子微笑起身迎向台前，準備迎接家人輪流上台",
+      "text": "2027 新春蒙恩・劇終謝幕（歡快音樂全程伴奏，家人輪流登場！）"
+    },
+    {
+      "id": "L64",
+      "act": "finale",
+      "kind": "line",
+      "scene": "finale",
+      "role": "grandpa",
+      "audio": "audio/lines/L64.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L64.mp3"
+      },
+      "dir": "伴著音樂從右側精神抖擻登場（④金麥）",
+      "text": "老智慧莫丟掉，新工具要辨清！"
+    },
+    {
+      "id": "L65",
+      "act": "finale",
+      "kind": "line",
+      "scene": "finale",
+      "role": "grandma",
+      "audio": "audio/lines/L65.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L65.mp3"
+      },
+      "dir": "伴著音樂從左側笑呵呵登場（持後台接過的⑤粉麥）",
+      "text": "少聽網上嚇唬人，感恩吃飯一家親！"
+    },
+    {
+      "id": "L66",
+      "act": "finale",
+      "kind": "line",
+      "scene": "finale",
+      "role": "dad",
+      "audio": "audio/lines/L66.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L66.mp3"
+      },
+      "dir": "伴著音樂從右側穩健登場（②藍麥）",
+      "text": "工作服事不走捷徑，凡事只為榮耀神！"
+    },
+    {
+      "id": "L67",
+      "act": "finale",
+      "kind": "line",
+      "scene": "finale",
+      "role": "mom",
+      "audio": "audio/lines/L67.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L67.mp3"
+      },
+      "dir": "台前微笑上前一步（①紅麥）",
+      "text": "真理回歸聖經，禱告親力親為！"
+    },
+    {
+      "id": "L68",
+      "act": "finale",
+      "kind": "line",
+      "scene": "finale",
+      "role": "son",
+      "audio": "audio/lines/L68.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L68.mp3"
+      },
+      "dir": "伴著音樂從右側元氣跑上台（③青麥）",
+      "text": "作業自己動腦筋，科技拿來去愛人！"
+    },
+    {
+      "id": "L69",
+      "act": "finale",
+      "kind": "line",
+      "scene": "finale",
+      "role": "daughter",
+      "audio": "audio/lines/L69.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L69.mp3"
+      },
+      "dir": "伴著音樂從左側登場站到奶奶身旁，順手接回⑤粉麥",
+      "text": "機器說再好，不如用真心！"
+    },
+    {
+      "id": "L70",
+      "act": "finale",
+      "kind": "line",
+      "scene": "finale",
+      "role": "all",
+      "audio": "audio/lines/L70.mp3",
+      "audio_sets": {
+        "ai": "audio/lines/L70.mp3"
+      },
+      "dir": "全體齊聲，拱手拜年鞠躬謝幕！",
+      "text": "AI 再聰明，有「愛」才成家！祝大家新春快樂，倚靠神、平安喜樂！在 AI 時代做更好的自己——榮神益人！"
+    }
+  ],
+  "cartoon_preview": {
+    "video": "video/我AI我家_動畫排練預覽.mp4",
+    "timestamps": {
+      "S01": {
+        "start": 0.0,
+        "end": 2.6,
+        "dur": 2.6
+      },
+      "S02": {
+        "start": 2.6,
+        "end": 5.8,
+        "dur": 3.2
+      },
+      "S03": {
+        "start": 5.8,
+        "end": 8.2,
+        "dur": 2.4
+      },
+      "L01": {
+        "start": 8.2,
+        "end": 16.63,
+        "dur": 8.43
+      },
+      "L02": {
+        "start": 16.63,
+        "end": 22.031,
+        "dur": 5.401
+      },
+      "L03": {
+        "start": 22.031,
+        "end": 26.072,
+        "dur": 4.041
+      },
+      "V01a": {
+        "start": 26.072,
+        "end": 32.789,
+        "dur": 6.717
+      },
+      "V01b": {
+        "start": 32.789,
+        "end": 40.36,
+        "dur": 7.571
+      },
+      "L04": {
+        "start": 40.36,
+        "end": 44.148,
+        "dur": 3.788
+      },
+      "L05": {
+        "start": 44.148,
+        "end": 50.662,
+        "dur": 6.514
+      },
+      "V02": {
+        "start": 50.662,
+        "end": 57.796,
+        "dur": 7.134
+      },
+      "L06": {
+        "start": 57.796,
+        "end": 69.489,
+        "dur": 11.693
+      },
+      "V03": {
+        "start": 69.489,
+        "end": 75.031,
+        "dur": 5.541
+      },
+      "L07": {
+        "start": 75.031,
+        "end": 78.983,
+        "dur": 3.952
+      },
+      "V04": {
+        "start": 78.983,
+        "end": 83.915,
+        "dur": 4.932
+      },
+      "L08": {
+        "start": 83.915,
+        "end": 87.484,
+        "dur": 3.569
+      },
+      "S04": {
+        "start": 87.484,
+        "end": 89.884,
+        "dur": 2.4
+      },
+      "L09": {
+        "start": 89.884,
+        "end": 98.583,
+        "dur": 8.699
+      },
+      "L10": {
+        "start": 98.583,
+        "end": 106.8,
+        "dur": 8.217
+      },
+      "L11": {
+        "start": 106.8,
+        "end": 109.619,
+        "dur": 2.818
+      },
+      "L12": {
+        "start": 109.619,
+        "end": 114.78,
+        "dur": 5.162
+      },
+      "L13": {
+        "start": 114.78,
+        "end": 122.519,
+        "dur": 7.739
+      },
+      "L14": {
+        "start": 122.519,
+        "end": 125.567,
+        "dur": 3.048
+      },
+      "L15": {
+        "start": 125.567,
+        "end": 132.517,
+        "dur": 6.95
+      },
+      "L16": {
+        "start": 132.517,
+        "end": 137.329,
+        "dur": 4.812
+      },
+      "L17a": {
+        "start": 137.329,
+        "end": 144.382,
+        "dur": 7.052
+      },
+      "L17b": {
+        "start": 144.382,
+        "end": 147.856,
+        "dur": 3.474
+      },
+      "L17c": {
+        "start": 147.856,
+        "end": 158.001,
+        "dur": 10.146
+      },
+      "L18": {
+        "start": 158.001,
+        "end": 160.21,
+        "dur": 2.209
+      },
+      "L18b": {
+        "start": 160.21,
+        "end": 163.213,
+        "dur": 3.003
+      },
+      "L19": {
+        "start": 163.213,
+        "end": 170.483,
+        "dur": 7.27
+      },
+      "S05": {
+        "start": 170.483,
+        "end": 172.883,
+        "dur": 2.4
+      },
+      "L20": {
+        "start": 172.883,
+        "end": 179.693,
+        "dur": 6.811
+      },
+      "L21": {
+        "start": 179.693,
+        "end": 184.298,
+        "dur": 4.605
+      },
+      "S06": {
+        "start": 184.298,
+        "end": 187.248,
+        "dur": 2.95
+      },
+      "L22": {
+        "start": 187.248,
+        "end": 190.78,
+        "dur": 3.532
+      },
+      "V06": {
+        "start": 190.78,
+        "end": 199.405,
+        "dur": 8.625
+      },
+      "L23": {
+        "start": 199.405,
+        "end": 211.251,
+        "dur": 11.846
+      },
+      "V07": {
+        "start": 211.251,
+        "end": 215.307,
+        "dur": 4.056
+      },
+      "L24": {
+        "start": 215.307,
+        "end": 220.252,
+        "dur": 4.945
+      },
+      "L25": {
+        "start": 220.252,
+        "end": 225.972,
+        "dur": 5.72
+      },
+      "L26": {
+        "start": 225.972,
+        "end": 231.421,
+        "dur": 5.448
+      },
+      "L27": {
+        "start": 231.421,
+        "end": 232.889,
+        "dur": 1.468
+      },
+      "L27b": {
+        "start": 232.889,
+        "end": 237.898,
+        "dur": 5.009
+      },
+      "L28": {
+        "start": 237.898,
+        "end": 242.342,
+        "dur": 4.444
+      },
+      "L29": {
+        "start": 242.342,
+        "end": 246.88,
+        "dur": 4.537
+      },
+      "S07": {
+        "start": 246.88,
+        "end": 249.28,
+        "dur": 2.4
+      },
+      "S08": {
+        "start": 249.28,
+        "end": 251.68,
+        "dur": 2.4
+      },
+      "L30": {
+        "start": 251.68,
+        "end": 261.241,
+        "dur": 9.561
+      },
+      "L31": {
+        "start": 261.241,
+        "end": 269.459,
+        "dur": 8.219
+      },
+      "L32": {
+        "start": 269.459,
+        "end": 274.048,
+        "dur": 4.588
+      },
+      "L33": {
+        "start": 274.048,
+        "end": 276.531,
+        "dur": 2.484
+      },
+      "L34": {
+        "start": 276.531,
+        "end": 283.585,
+        "dur": 7.053
+      },
+      "L35": {
+        "start": 283.585,
+        "end": 288.596,
+        "dur": 5.011
+      },
+      "L36": {
+        "start": 288.596,
+        "end": 301.918,
+        "dur": 13.322
+      },
+      "L37": {
+        "start": 301.918,
+        "end": 309.339,
+        "dur": 7.421
+      },
+      "L38": {
+        "start": 309.339,
+        "end": 317.721,
+        "dur": 8.383
+      },
+      "L39": {
+        "start": 317.721,
+        "end": 319.362,
+        "dur": 1.641
+      },
+      "L40": {
+        "start": 319.362,
+        "end": 328.305,
+        "dur": 8.943
+      },
+      "L41": {
+        "start": 328.305,
+        "end": 346.668,
+        "dur": 18.362
+      },
+      "L42": {
+        "start": 346.668,
+        "end": 352.898,
+        "dur": 6.23
+      },
+      "L43": {
+        "start": 352.898,
+        "end": 358.867,
+        "dur": 5.969
+      },
+      "L44": {
+        "start": 358.867,
+        "end": 364.369,
+        "dur": 5.502
+      },
+      "L45": {
+        "start": 364.369,
+        "end": 373.383,
+        "dur": 9.014
+      },
+      "S09": {
+        "start": 373.383,
+        "end": 375.783,
+        "dur": 2.4
+      },
+      "L46": {
+        "start": 375.783,
+        "end": 380.552,
+        "dur": 4.769
+      },
+      "L47": {
+        "start": 380.552,
+        "end": 384.354,
+        "dur": 3.802
+      },
+      "L48": {
+        "start": 384.354,
+        "end": 392.908,
+        "dur": 8.554
+      },
+      "L49": {
+        "start": 392.908,
+        "end": 395.202,
+        "dur": 2.294
+      },
+      "L50": {
+        "start": 395.202,
+        "end": 406.049,
+        "dur": 10.848
+      },
+      "L51": {
+        "start": 406.049,
+        "end": 409.602,
+        "dur": 3.552
+      },
+      "L52": {
+        "start": 409.602,
+        "end": 418.651,
+        "dur": 9.05
+      },
+      "S10": {
+        "start": 418.651,
+        "end": 421.051,
+        "dur": 2.4
+      },
+      "S11": {
+        "start": 421.051,
+        "end": 423.451,
+        "dur": 2.4
+      },
+      "L53": {
+        "start": 423.451,
+        "end": 428.779,
+        "dur": 5.328
+      },
+      "L54": {
+        "start": 428.779,
+        "end": 434.363,
+        "dur": 5.584
+      },
+      "L55": {
+        "start": 434.363,
+        "end": 437.481,
+        "dur": 3.118
+      },
+      "L56": {
+        "start": 437.481,
+        "end": 442.878,
+        "dur": 5.397
+      },
+      "L56b": {
+        "start": 442.878,
+        "end": 443.826,
+        "dur": 0.948
+      },
+      "L56c": {
+        "start": 443.826,
+        "end": 452.324,
+        "dur": 8.498
+      },
+      "L57": {
+        "start": 452.324,
+        "end": 456.512,
+        "dur": 4.188
+      },
+      "L58": {
+        "start": 456.512,
+        "end": 459.933,
+        "dur": 3.421
+      },
+      "L59": {
+        "start": 459.933,
+        "end": 471.305,
+        "dur": 11.372
+      },
+      "L59b": {
+        "start": 471.305,
+        "end": 473.373,
+        "dur": 2.068
+      },
+      "L60": {
+        "start": 473.373,
+        "end": 478.874,
+        "dur": 5.5
+      },
+      "L61": {
+        "start": 478.874,
+        "end": 483.679,
+        "dur": 4.806
+      },
+      "L62": {
+        "start": 483.679,
+        "end": 487.156,
+        "dur": 3.477
+      },
+      "L62a": {
+        "start": 487.156,
+        "end": 489.662,
+        "dur": 2.505
+      },
+      "L62b": {
+        "start": 489.662,
+        "end": 493.043,
+        "dur": 3.381
+      },
+      "L62c": {
+        "start": 493.043,
+        "end": 496.024,
+        "dur": 2.981
+      },
+      "L62d": {
+        "start": 496.024,
+        "end": 498.646,
+        "dur": 2.622
+      },
+      "S12_0": {
+        "start": 498.646,
+        "end": 501.046,
+        "dur": 2.4
+      },
+      "V08a": {
+        "start": 501.046,
+        "end": 507.709,
+        "dur": 6.662
+      },
+      "V08b": {
+        "start": 507.709,
+        "end": 512.527,
+        "dur": 4.818
+      },
+      "V08c": {
+        "start": 512.527,
+        "end": 517.181,
+        "dur": 4.654
+      },
+      "S13": {
+        "start": 517.181,
+        "end": 522.381,
+        "dur": 5.2
+      },
+      "L63": {
+        "start": 522.381,
+        "end": 533.48,
+        "dur": 11.099
+      },
+      "S14": {
+        "start": 533.48,
+        "end": 535.68,
+        "dur": 2.2
+      },
+      "L64": {
+        "start": 535.68,
+        "end": 539.299,
+        "dur": 3.619
+      },
+      "L65": {
+        "start": 539.299,
+        "end": 542.991,
+        "dur": 3.692
+      },
+      "L66": {
+        "start": 542.991,
+        "end": 546.607,
+        "dur": 3.616
+      },
+      "L67": {
+        "start": 546.607,
+        "end": 549.501,
+        "dur": 2.894
+      },
+      "L68": {
+        "start": 549.501,
+        "end": 552.376,
+        "dur": 2.875
+      },
+      "L69": {
+        "start": 552.376,
+        "end": 555.055,
+        "dur": 2.679
+      },
+      "L70": {
+        "start": 555.055,
+        "end": 567.192,
+        "dur": 12.137
+      }
+    }
+  }
+}
